@@ -29,25 +29,25 @@
     shanai: {
       name: '社内SE転職ナビ',
       reason: '社内SEへの転職に特化したエージェントです。客先常駐を離れ、ひとつの会社のシステムに腰を据えて関わりたい方に向いています。',
-      url: 'https://px.a8.net/svt/ejp?a8mat=4BIHVI+7T0MB6+3IZO+HV7V6',
+      url: 'https://px.a8.net/svt/ejp?a8mat=4BIHVI+7T0N2Y+3IZO+HV7V6',
       detail: 'agent-shanai-se.html'
     },
     techclips: {
       name: 'TechClipsエージェント',
       reason: 'ITエンジニアの転職に特化したエージェントです。これまでの開発経験を活かして、年収アップやキャリアアップを目指す方に向いています。',
-      url: 'https://px.a8.net/svt/ejp?a8mat=4BIHVI+76ZKXE+3SWM+5YJRM',
+      url: 'https://px.a8.net/svt/ejp?a8mat=4BIHVI+76ZLP6+3SWM+5YJRM',
       detail: 'agent-techclips.html'
     },
     aidea: {
       name: 'AIdea Career',
       reason: 'AI・ITの転職に特化したエージェントです。AI関連職種へのキャリアチェンジや、AI領域の求人動向を知りたい方に向いています。',
-      url: 'https://px.a8.net/svt/ejp?a8mat=4BIHVI+7EQ7SI+4VYG+NTJWY',
+      url: 'https://px.a8.net/svt/ejp?a8mat=4BIHVI+7EQ8KA+4VYG+NTJWY',
       detail: 'agent-aidea.html'
     },
     pro: {
       name: 'IT転職エージェント＠PRO人',
       reason: 'IT専門の転職エージェントです。未経験向けと経験者向けの窓口があり、キャリア相談から手厚く始めたい方に向いています。',
-      url: 'https://px.a8.net/svt/ejp?a8mat=4BIHVI+7JHOMQ+4GWI+BWVTE',
+      url: 'https://px.a8.net/svt/ejp?a8mat=4BIHVI+7JHPEI+4GWI+BWVTE',
       detail: 'agent-pro.html'
     }
   };
