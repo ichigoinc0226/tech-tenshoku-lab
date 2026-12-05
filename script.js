@@ -22,7 +22,7 @@
   if (!body) return;
   var steps = [
     { q: '今の働き方に一番近いのは？', opts: ['客先常駐・SES', '社内SE・自社開発', 'その他・未経験'] },
-    { q: '転職で優先したいのは？', opts: ['働き方を変えたい', '年収を上げたい', '手厚いサポートがほしい'] },
+    { q: '転職で優先したいのは？', opts: ['働き方を変えたい', '年収を上げたい', '手厚いサポートがほしい', 'AI領域に挑戦したい'] },
     { q: 'エンジニアとしての経験は？', opts: ['未経験〜1年', '2〜4年', '5年以上'] }
   ];
   var results = {
@@ -37,6 +37,12 @@
       reason: 'ITエンジニアの転職に特化したエージェントです。これまでの開発経験を活かして、年収アップやキャリアアップを目指す方に向いています。',
       url: 'https://px.a8.net/svt/ejp?a8mat=4BIHVI+76ZKXE+3SWM+5YJRM',
       detail: 'agent-techclips.html'
+    },
+    aidea: {
+      name: 'AIdea Career',
+      reason: 'AI・ITの転職に特化したエージェントです。AI関連職種へのキャリアチェンジや、AI領域の求人動向を知りたい方に向いています。',
+      url: 'https://px.a8.net/svt/ejp?a8mat=4BIHVI+7EQ7SI+4VYG+NTJWY',
+      detail: 'agent-aidea.html'
     },
     pro: {
       name: 'IT転職エージェント＠PRO人',
@@ -65,7 +71,8 @@
   }
   function renderResult() {
     var key;
-    if (answers[0] === 0 || answers[1] === 0) key = 'shanai';
+    if (answers[1] === 3) key = 'aidea';
+    else if (answers[0] === 0 || answers[1] === 0) key = 'shanai';
     else if (answers[2] === 0 || answers[1] === 2) key = 'pro';
     else key = 'techclips';
     var r = results[key];
