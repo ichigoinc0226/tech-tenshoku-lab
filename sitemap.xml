@@ -26,6 +26,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://tech-tenshoku-lab.pages.dev/agent-ritsuan.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://tech-tenshoku-lab.pages.dev/choice.html</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
@@ -74,5 +79,115 @@
     <loc>https://tech-tenshoku-lab.pages.dev/ai-career.html</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://tech-tenshoku-lab.pages.dev/ses-roadmap-500.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://tech-tenshoku-lab.pages.dev/ses-unit-price.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://tech-tenshoku-lab.pages.dev/ses-own-price.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://tech-tenshoku-lab.pages.dev/ses-salary-stuck.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://tech-tenshoku-lab.pages.dev/ses-high-return.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://tech-tenshoku-lab.pages.dev/ses-resign.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://tech-tenshoku-lab.pages.dev/ses-quit-check.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://tech-tenshoku-lab.pages.dev/ses-timing.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://tech-tenshoku-lab.pages.dev/ses-to-shanai-se.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://tech-tenshoku-lab.pages.dev/ses-skill-sheet.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://tech-tenshoku-lab.pages.dev/ses-career-map.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://tech-tenshoku-lab.pages.dev/ses-yametoke.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://tech-tenshoku-lab.pages.dev/ses-black.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://tech-tenshoku-lab.pages.dev/ses-20s.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://tech-tenshoku-lab.pages.dev/ses-30s.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://tech-tenshoku-lab.pages.dev/ses-interview.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://tech-tenshoku-lab.pages.dev/ses-negotiation-current.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://tech-tenshoku-lab.pages.dev/ses-freelance-compare.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://tech-tenshoku-lab.pages.dev/agents-multiple.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://tech-tenshoku-lab.pages.dev/agent-interview-questions.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://tech-tenshoku-lab.pages.dev/offer-check.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://tech-tenshoku-lab.pages.dev/retirement-negotiation.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
   </url>
 </urlset>
