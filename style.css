@@ -775,7 +775,7 @@ a { color: var(--blue-text); }
 .rank-badge-1 { background: linear-gradient(180deg, #F6C945, #D99A16); font-size: 1.05rem; padding: 5px 20px; box-shadow: 0 2px 8px rgba(0, 0, 0, 0.3); }
 .rank-badge-2 { background: linear-gradient(180deg, #C3CEDA, #8FA3B5); }
 .rank-badge-3 { background: linear-gradient(180deg, #DFA878, #B97F4E); }
-.rank-catch { font-size: 0.82rem; font-weight: 700; }
+.rank-catch { font-size: 1rem; font-weight: 700; }
 .rank-1 .rank-catch { color: #F6C945; }
 .rank-2 .rank-catch { color: #C8D6E2; }
 .rank-3 .rank-catch { color: #D8BFA8; }
@@ -819,3 +819,9 @@ a { color: var(--blue-text); }
   .agent-card { padding: 22px 18px; }
   .cta-band { padding: 36px 22px; }
 }
+.card-banner { margin: 14px auto 4px; max-width: 300px; }
+.card-banner img { max-width: 100%; height: auto; border-radius: 8px; }
+.card-banner-label { font-weight: 700; font-size: 0.95rem; margin: 10px 0 0; }
+.quiz-banner { margin: 16px auto 4px; max-width: 300px; }
+.quiz-banner img { max-width: 100%; height: auto; border-radius: 8px; }
+.updated { color: #46617A; font-size: 0.85rem; margin-top: 8px; }
