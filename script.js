@@ -32,6 +32,12 @@
       url: 'https://px.a8.net/svt/ejp?a8mat=4BIHVI+7T0N2Y+3IZO+HV7V6',
       detail: 'agent-shanai-se.html'
     },
+    techgo: {
+      name: 'TechGo（テックゴー）',
+      reason: 'ITエンジニア・ITコンサル転職に特化したエージェントです。ハイクラス求人を扱い、年収の天井を上げたい経験者に向いています。',
+      url: 'https://px.a8.net/svt/ejp?a8mat=4BIHVI+6ZUEFU+5B0Y+HV7V6',
+      detail: 'agent-techgo.html'
+    },
     techclips: {
       name: 'TechClipsエージェント',
       reason: 'ITエンジニアの転職に特化したエージェントです。これまでの開発経験を活かして、年収アップやキャリアアップを目指す方に向いています。',
@@ -52,14 +58,19 @@
     }
   };
   var answers = [];
+  function progressHtml(pct) {
+    return '<div class="quiz-progress"><div class="quiz-progress-fill" style="width:' + pct + '%"></div></div>';
+  }
   function renderStep(i) {
     var s = steps[i];
-    var html = '<p class="quiz-step-label">質問 ' + (i + 1) + ' / ' + steps.length + '</p>' +
+    var html = '<div class="quiz-anim"><span class="quiz-tag">30秒で診断</span>' +
+      progressHtml(Math.round((i / steps.length) * 100)) +
+      '<p class="quiz-step-label">質問 ' + (i + 1) + ' / ' + steps.length + '</p>' +
       '<p class="quiz-q">' + s.q + '</p><div class="quiz-opts">';
     s.opts.forEach(function (o, idx) {
       html += '<button type="button" class="quiz-opt" data-i="' + idx + '">' + o + '</button>';
     });
-    html += '</div>';
+    html += '</div></div>';
     body.innerHTML = html;
     body.querySelectorAll('.quiz-opt').forEach(function (b) {
       b.addEventListener('click', function () {
@@ -72,20 +83,23 @@
   function renderResult() {
     var key;
     if (answers[1] === 3) key = 'aidea';
+    else if (answers[1] === 1 && answers[2] === 2) key = 'techgo';
     else if (answers[0] === 0 || answers[1] === 0) key = 'shanai';
     else if (answers[2] === 0 || answers[1] === 2) key = 'pro';
     else key = 'techclips';
     var r = results[key];
-    body.innerHTML = '<div class="quiz-result show">' +
-      '<p class="quiz-step-label">診断結果</p>' +
-      '<h3>あなたにおすすめ：' + r.name + '</h3>' +
+    body.innerHTML = '<div class="quiz-result show quiz-anim">' +
+      '<span class="quiz-tag">診断完了</span>' +
+      progressHtml(100) +
+      '<p class="quiz-rec">あなたにおすすめのエージェントは</p>' +
+      '<h3>' + r.name + '</h3>' +
       '<p>' + r.reason + '</p>' +
-      '<div class="agent-actions">' +
-      '<a class="btn" href="' + r.url + '" target="_blank" rel="noopener sponsored">無料で相談する</a>' +
-      '<a class="detail-link" href="' + r.detail + '">詳しく見る →</a>' +
-      '<button type="button" class="quiz-opt" id="quiz-retry">もう一度診断する</button>' +
+      '<a class="quiz-cta" href="' + r.url + '" target="_blank" rel="noopener sponsored">無料で相談する</a>' +
+      '<div class="agent-actions" style="margin-top:14px;">' +
+      '<a class="detail-link" href="' + r.detail + '">特徴を詳しく見る →</a>' +
+      '<button type="button" class="quiz-retry" id="quiz-retry">もう一度診断する</button>' +
       '</div>' +
-      '<p class="source" style="margin-top:12px;">※ 診断は目安です。複数登録して比較することも一般的です。</p>' +
+      '<p class="source" style="margin-top:12px;color:#8FA9C0;">※ 診断は目安です。複数登録して比較することも一般的です。</p>' +
       '</div>';
     document.getElementById('quiz-retry').addEventListener('click', function () {
       answers = [];
