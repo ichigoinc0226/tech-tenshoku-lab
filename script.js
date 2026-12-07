@@ -29,7 +29,6 @@
     shanai: {
       name: '社内SE転職ナビ',
       reason: '社内SEへの転職に特化したエージェントです。客先常駐を離れ、ひとつの会社のシステムに腰を据えて関わりたい方に向いています。',
-      url: 'https://px.a8.net/svt/ejp?a8mat=4BIHVI+7T0N2Y+3IZO+HV7V6',
       detail: 'agent-shanai-se.html',
       bhref: 'https://px.a8.net/svt/ejp?a8mat=4BIHVI+7T0N2Y+3IZO+I3SI9',
       bimg: 'https://www22.a8.net/svt/bgt?aid=261203454472&wid=002&eno=01&mid=s00000016458003041000&mc=1',
@@ -38,7 +37,6 @@
     techgo: {
       name: 'TechGo（テックゴー）',
       reason: 'ITエンジニア・ITコンサル転職に特化したエージェントです。ハイクラス求人を扱い、年収の天井を上げたい経験者に向いています。',
-      url: 'https://px.a8.net/svt/ejp?a8mat=4BIHVI+6ZUEFU+5B0Y+HV7V6',
       detail: 'agent-techgo.html',
       bhref: 'https://px.a8.net/svt/ejp?a8mat=4BIHVI+6ZUEFU+5B0Y+I0KRL',
       bimg: 'https://www22.a8.net/svt/bgt?aid=261203454423&wid=002&eno=01&mid=s00000024757003026000&mc=1',
@@ -47,7 +45,6 @@
     techclips: {
       name: 'TechClipsエージェント',
       reason: 'ITエンジニアの転職に特化したエージェントです。これまでの開発経験を活かして、年収アップやキャリアアップを目指す方に向いています。',
-      url: 'https://px.a8.net/svt/ejp?a8mat=4BIHVI+76ZLP6+3SWM+5YJRM',
       detail: 'agent-techclips.html',
       bhref: 'https://px.a8.net/svt/ejp?a8mat=4BIHVI+76ZLP6+3SWM+601S1',
       bimg: 'https://www21.a8.net/svt/bgt?aid=261203454435&wid=002&eno=01&mid=s00000017743001008000&mc=1',
@@ -56,7 +53,6 @@
     aidea: {
       name: 'AIdea Career',
       reason: 'AI・ITの転職に特化したエージェントです。AI関連職種へのキャリアチェンジや、AI領域の求人動向を知りたい方に向いています。',
-      url: 'https://px.a8.net/svt/ejp?a8mat=4BIHVI+7EQ8KA+4VYG+NTJWY',
       detail: 'agent-aidea.html',
       bhref: 'https://px.a8.net/svt/ejp?a8mat=4BIHVI+7EQ8KA+4VYG+NU729',
       bimg: 'https://www29.a8.net/svt/bgt?aid=261203454448&wid=002&eno=01&mid=s00000022804004004000&mc=1',
@@ -65,7 +61,6 @@
     pro: {
       name: 'IT転職エージェント＠PRO人',
       reason: 'IT専門の転職エージェントです。未経験向けと経験者向けの窓口があり、キャリア相談から手厚く始めたい方に向いています。',
-      url: 'https://px.a8.net/svt/ejp?a8mat=4BIHVI+7JHPEI+4GWI+BWVTE',
       detail: 'agent-pro.html',
       bhref: 'https://px.a8.net/svt/ejp?a8mat=4BIHVI+7JHPEI+4GWI+BZVU9',
       bimg: 'https://www27.a8.net/svt/bgt?aid=261203454456&wid=002&eno=01&mid=s00000020853002015000&mc=1',
@@ -78,7 +73,7 @@
   }
   function renderStep(i) {
     var s = steps[i];
-    var html = '<div class="quiz-anim"><span class="quiz-tag">30秒で診断</span>' +
+    var html = '<div class="quiz-anim"><span class="quiz-tag">10秒で診断</span>' +
       progressHtml(Math.round((i / steps.length) * 100)) +
       '<p class="quiz-step-label">質問 ' + (i + 1) + ' / ' + steps.length + '</p>' +
       '<p class="quiz-q">' + s.q + '</p><div class="quiz-opts">';
@@ -95,14 +90,15 @@
       });
     });
   }
+  function decideResult(a) {
+    if (a[1] === 3) return 'aidea';
+    if (a[1] === 1 && a[2] === 2) return 'techgo';
+    if (a[0] === 0 || a[1] === 0) return 'shanai';
+    if (a[2] === 0 || a[1] === 2) return 'pro';
+    return 'techclips';
+  }
   function renderResult() {
-    var key;
-    if (answers[1] === 3) key = 'aidea';
-    else if (answers[1] === 1 && answers[2] === 2) key = 'techgo';
-    else if (answers[0] === 0 || answers[1] === 0) key = 'shanai';
-    else if (answers[2] === 0 || answers[1] === 2) key = 'pro';
-    else key = 'techclips';
-    var r = results[key];
+    var r = results[decideResult(answers)];
     body.innerHTML = '<div class="quiz-result show quiz-anim">' +
       '<span class="quiz-tag">診断完了</span>' +
       progressHtml(100) +
