@@ -196,6 +196,21 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://tech-tenshoku-lab.pages.dev/ses-roadmap-450.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://tech-tenshoku-lab.pages.dev/ses-roadmap-550.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://tech-tenshoku-lab.pages.dev/ses-roadmap-650.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://tech-tenshoku-lab.pages.dev/ses-roadmap-700.html</loc>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
